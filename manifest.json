@@ -1,6 +1,6 @@
 {
   "name": "SmartShopList",
-  "short_name": "ShopList",
+  "short_name": "SmartShopList",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#EAFEEA",

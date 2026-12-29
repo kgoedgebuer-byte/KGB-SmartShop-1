@@ -47,8 +47,10 @@ Color(0xFFC5CAE9),
   ];
 
   // Thema & voorkeuren
-  Color bg = Colors.pink.shade50;
-  Color border = Colors.pink.shade200;
+  // Professionele standaard (2026-12-29): fris markt groen/oranje.
+  // Alleen zonder bewaarde keuze; _loadPrefs() zet een eigen keuze terug.
+  Color bg = Colors.lightGreen.shade50;
+  Color border = Colors.orange.shade300;
   ThemeMode mode = ThemeMode.light;
   String taal = "NL";
 
@@ -141,8 +143,8 @@ Heijn","Kruidvat","Action","Algemeen"
   void _resetStorage() {
     html.window.localStorage.remove(_prefsKey);
     html.window.localStorage.remove(_dataKey);
-    bg = Colors.pink.shade50;
-    border = Colors.pink.shade200;
+    bg = Colors.lightGreen.shade50;
+    border = Colors.orange.shade300;
     mode = ThemeMode.light;
     taal = "NL";
     for (final w in winkels) { data[w] = <Item>[]; }
